@@ -21,6 +21,20 @@
             This is a modern responsive Laravel welcome page using Bootstrap and Vite.
         </p>
 
+        <div class="container text-center my-4">
+            <div class="row align-items-start">
+                <div class="col-12 col-lg-4 p-3 border">
+                One of three columns
+                </div>
+                <div class="col-12 col-lg-4 p-3 border">
+                One of three columns
+                </div>
+                <div class="col-12 col-lg-4 p-3 border">
+                One of three columns
+                </div>
+            </div>
+        </div>
+
 
         {{-- Footer Note --}}
         <small class="text-muted mt-4">
