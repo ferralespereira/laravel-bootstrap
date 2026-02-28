@@ -43,6 +43,7 @@
     </div>
 
     <!-- Vite compiled JS -->
-    @vite('resources/js/app.js')
+    @vite('resources/js/app.ts')
+    @vite('resources/js/welcome.ts')
 </body>
 </html>
